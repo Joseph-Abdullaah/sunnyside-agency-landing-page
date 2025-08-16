@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+
+:root {  
+    /* Primary Colors */
+    --color-red-400: #fe7867;
+    --color-yellow-500: #fad4003d;
+    --color-green-800: #25564b;
+    --color-blue-800: #19536b;
+    --color-green-500: #458c7d;
+  
+    /* Neutral Colors */
+    --color-grey-950: #24303d;
+    --color-grey-600: #5a636c;
+    --color-grey-550: #818498;
+    --color-grey-400: #a7abae;
+    --color-white: #ffffff;
+  
+    /* Typography */
+    --font-size-body: 18px;
+    --font-family-barlow: "Barlow", sans-serif;
+    --font-weight-barlow: 600;
+    --font-family-fraunces: "Fraunces", serif;
+    --font-weight-fraunces-bold: 700;
+    --font-weight-fraunces-black: 900;
+  }
