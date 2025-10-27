@@ -1,353 +1,325 @@
-/* Mobile First Responsive Design */
-
 /* Large Desktop (1440px and above) */
 @media (min-width: 1440px) {
-    .header__container {
-        padding: 3.7rem 0;
-        width: 94.5%;
-    }
-    
-    .hero__title {
-        font-size: 5.5rem;
-        letter-spacing: 12px;
-    }
-    
-    .features {
-        grid-template-columns: repeat(2, 1fr);
-    }
-    
-    .testimonials {
-        padding: 16rem 16rem;
-    }
-    
-    .testimonials__list {
-        grid-template-columns: repeat(3, 1fr);
-    }
-    
-    .gallery {
-        grid-template-columns: repeat(4, 1fr);
-    }
+  .header__container {
+    padding: 3.7rem 0;
+    width: 94.5%;
+  }
+
+  .hero__title {
+    font-size: 5.5rem;
+    letter-spacing: 12px;
+  }
+
+  .features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .testimonials {
+    padding: 16rem 16rem;
+  }
+
+  .testimonials__list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gallery {
+    grid-template-columns: repeat(4, 1fr);
+  }
 }
 
 /* Desktop (1024px to 1439px) */
 @media (max-width: 1439px) and (min-width: 1024px) {
-    .header__container {
-        padding: 3rem 2rem;
-        width: 95%;
-    }
-    
-    .hero__title {
-        font-size: 4.5rem;
-        letter-spacing: 10px;
-    }
-    
-    .features {
-        grid-template-columns: repeat(2, 1fr);
-    }
-    
-    .feature--brand {
-        padding: 0 6rem 0 12rem;
-    }
-    
-    .feature--audience {
-        padding: 0 12rem 0 6rem;
-    }
-    
-    .testimonials {
-        padding: 12rem 8rem;
-    }
-    
-    .testimonials__list {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 2rem;
-    }
-    
-    .gallery {
-        grid-template-columns: repeat(4, 1fr);
-    }
+  .header__container {
+    padding: 3rem 2rem;
+    width: 95%;
+  }
+
+  .hero__title {
+    font-size: 4.5rem;
+    letter-spacing: 10px;
+  }
+
+  .features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .feature--brand {
+    padding: 0 6rem 0 12rem;
+  }
+
+  .feature--audience {
+    padding: 0 12rem 0 6rem;
+  }
+
+  .testimonials {
+    padding: 12rem 8rem;
+  }
+
+  .testimonials__list {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(4, 1fr);
+  }
 }
 
 /* Tablet (768px to 1023px) */
 @media (max-width: 1100px) {
-    .header__container {
-        padding: 2.5rem 2rem;
-        width: 95%;
-    }
-    
-    .nav__list {
-        gap: 3rem;
-    }
-    
-    .nav__link {
-        font-size: 1.6rem;
-    }
-    
-    .nav__contact {
-        padding: 1.4rem 2.4rem;
-        font-size: 1.4rem;
-    }
-    
-    .hero__title {
-        font-size: 3.8rem;
-        letter-spacing: 8px;
-        top: 25%;
-    }
-    
-    .feature__img {
-        width: 100%;
-    }
-    /* .features {
-        grid-template-columns: 1fr;
-    }
+  .header__container {
+    padding: 2.5rem 2rem;
+    width: 95%;
+  }
 
-    .feature__img1 {
-        grid-row: 1 / 2;
-    }
+  .nav__list {
+    gap: 3rem;
+  }
 
-    .feature--brand {
-        grid-row: 2/ 3;
-    }
+  .nav__link {
+    font-size: 1.6rem;
+  }
 
-    .feature__img2 {
-        grid-row: 3/ 4;
-    }
+  .nav__contact {
+    padding: 1.4rem 2.4rem;
+    font-size: 1.4rem;
+  }
 
-    .feature--audience {
-        grid-row: 4/ 5;
-    } */
-    
-    .feature--brand,
-    .feature--audience {
-        padding: 6rem 4rem;
-    }
-    
-    
-    .feature__text > h2 {
-        font-size: 3.5rem;
-    }
-    
-    .feature__text > p {
-        font-size: 1.6rem;
-    }
+  .hero__title {
+    font-size: 3.8rem;
+    letter-spacing: 8px;
+    top: 45%;
+  }
 
-    h3 {
-        font-size: 2.8rem;
-    }
+  .hero__arrow {
+    top: 70%;
+  }
 
-    .feature__design__text__overlay > p, .feature__photography__text__overlay > p {
-        font-size: 1.4rem;
-    }
-    
-    .testimonials {
-        padding: 8rem 4rem;
-        gap: 6rem;
-    }
-    
-    .testimonials__list {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 2rem;
-    }
-    
-    .testimonial {
-        gap: 4rem;
-    }
-    
-    .gallery {
-        grid-template-columns: repeat(2, 1fr);
-    }
+  .feature__img {
+    width: 100%;
+  }
+
+  .feature--brand,
+  .feature--audience {
+    padding: 6rem 4rem;
+  }
+
+  .feature__text > h2 {
+    font-size: 3.5rem;
+  }
+
+  .feature__text > p {
+    font-size: 1.6rem;
+  }
+
+  h3 {
+    font-size: 2.8rem;
+  }
+
+  .feature__design__text__overlay > p,
+  .feature__photography__text__overlay > p {
+    font-size: 1.4rem;
+  }
+
+  .testimonials {
+    padding: 8rem 4rem;
+    gap: 6rem;
+  }
+
+  .testimonials__list {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+
+  .testimonial {
+    gap: 4rem;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 /* Mobile (up to 768px) */
 @media (max-width: 960px) {
-    /* html {
-        font-size: 60%;
-    } */
+  /* Header Mobile Styles */
+  .nav__list {
+    display: block;
+  }
 
-    /* Header Mobile Styles */
-    .nav__list {
-        display: block;
-    }
-    
-    
-    
-    .nav__toggle img {
-        width: 2.4rem;
-        height: auto;
-    }
-    
-    .header__container {
-        padding: 2rem 2rem;
-        width: 90%;
-    }
-    
-    .logo {
-        max-width: 140px;
-    }
-    
-    /* Hero Mobile Styles */
-    .hero__title {
-        font-size: 2.8rem;
-        letter-spacing: 6px;
-        top: 20%;
-        padding: 0 2rem;
-    }
-    
-    .hero__arrow {
-        margin-top: 1rem;
-    }
-    
-    /* Features Mobile Styles */
-    .features {
-        grid-template-columns: 1fr;
-    }
-    
-    .feature__img1 {
-        grid-row: 1 / 2;
-    }
+  .nav__toggle img {
+    width: 2.4rem;
+    height: auto;
+  }
 
-    .feature--brand {
-        grid-row: 2/ 3;
-    }
+  .header__container {
+    padding: 2rem 2rem;
+    width: 90%;
+  }
 
-    .feature__img2 {
-        grid-row: 3/ 4;
-    }
+  .logo {
+    max-width: 140px;
+  }
 
-    .feature--audience {
-        grid-row: 4/ 5;
-    }
+  /* Hero Mobile Styles */
+  .hero__title {
+    font-size: 2.8rem;
+    letter-spacing: 6px;
+    top: 40%;
+    padding: 0 2rem;
+  }
 
-    .feature--brand,
-    .feature--audience {
-        padding: 4rem 2rem;
-    }
-    
-    
-    .feature__text {
-        gap: 2.5rem;
-    }
-    
-    .feature__text > h2 {
-        font-size: 2.8rem;
-    }
-    
-    .feature__text > p {
-        font-size: 1.5rem;
-    }
-    
-    .feature__design__text__overlay,
-    .feature__photography__text__overlay {
-        top: 70%;
-        padding: 0 2rem;
-        gap: 2rem;
-    }
-    
-    .feature__design__text__overlay > h3,
-    .feature__photography__text__overlay > h3 {
-        font-size: 2.4rem;
-    }
-    
-    .feature__design__text__overlay > p,
-    .feature__photography__text__overlay > p {
-        font-size: 1.4rem;
-    }
-    
-    /* Testimonials Mobile Styles */
-    .testimonials {
-        padding: 6rem 2rem;
-        gap: 4rem;
-    }
-    
-    .testimonials__title {
-        font-size: 1.6rem;
-        letter-spacing: 4px;
-    }
-    
-    .testimonials__list {
-        grid-template-columns: 1fr;
-        gap: 4rem;
-    }
-    
-    .testimonial {
-        gap: 3rem;
-    }
-    
-    .testimonial__text {
-        font-size: 1.6rem;
-    }
-    
-    .testimonial__name {
-        font-size: 1.6rem;
-        margin-right: 0;
-    }
-    
-    .testimonial__role {
-        font-size: 1.3rem;
-        margin-right: 0;
-    }
-    
-    /* Gallery Mobile Styles */
-    .gallery {
-        grid-template-columns: repeat(2, 1fr);
-    }
-    
-    /* Footer Mobile Styles */
-    footer {
-        padding: 4rem 2rem;
-        gap: 2.5rem;
-    }
-    
-    .footer__logo {
-        font-size: 2.8rem;
-        margin-bottom: 3rem;
-    }
-    
-    .footer__nav__ul {
-        gap: 4rem;
-        flex-direction: column;
-    }
-    
-    .footer__nav > ul > li > a {
-        font-size: 1.6rem;
-    }
-    
-    .footer__social {
-        gap: 2.5rem;
-        font-size: 1.8rem;
-    }
+  /* Features Mobile Styles */
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .feature__img1 {
+    grid-row: 1 / 2;
+  }
+
+  .feature--brand {
+    grid-row: 2/ 3;
+  }
+
+  .feature__img2 {
+    grid-row: 3/ 4;
+  }
+
+  .feature--audience {
+    grid-row: 4/ 5;
+  }
+
+  .feature--brand,
+  .feature--audience {
+    padding: 4rem 2rem;
+  }
+
+  .feature__text {
+    gap: 2.5rem;
+  }
+
+  .feature__text > h2 {
+    font-size: 2.8rem;
+  }
+
+  .feature__text > p {
+    font-size: 1.5rem;
+  }
+
+  .feature__design__text__overlay,
+  .feature__photography__text__overlay {
+    top: 70%;
+    padding: 0 2rem;
+    gap: 2rem;
+  }
+
+  .feature__design__text__overlay > h3,
+  .feature__photography__text__overlay > h3 {
+    font-size: 2.4rem;
+  }
+
+  .feature__design__text__overlay > p,
+  .feature__photography__text__overlay > p {
+    font-size: 1.4rem;
+  }
+
+  /* Testimonials Mobile Styles */
+  .testimonials {
+    padding: 6rem 2rem;
+    gap: 4rem;
+  }
+
+  .testimonials__title {
+    font-size: 1.6rem;
+    letter-spacing: 4px;
+  }
+
+  .testimonials__list {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+
+  .testimonial {
+    gap: 3rem;
+  }
+
+  .testimonial__text {
+    font-size: 1.6rem;
+  }
+
+  .testimonial__name {
+    font-size: 1.6rem;
+    margin-right: 0;
+  }
+
+  .testimonial__role {
+    font-size: 1.3rem;
+    margin-right: 0;
+  }
+
+  /* Gallery Mobile Styles */
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Footer Mobile Styles */
+  footer {
+    padding: 4rem 2rem;
+    gap: 2.5rem;
+  }
+
+  .footer__logo {
+    font-size: 2.8rem;
+    margin-bottom: 3rem;
+  }
+
+  .footer__nav__ul {
+    gap: 4rem;
+    flex-direction: column;
+  }
+
+  .footer__nav > ul > li > a {
+    font-size: 1.6rem;
+  }
+
+  .footer__social {
+    gap: 2.5rem;
+    font-size: 1.8rem;
+  }
 }
 
 /* Small Mobile (up to 480px) */
 @media (max-width: 480px) {
-    .header__container {
-        padding: 1.5rem 1.5rem;
-        width: 95%;
-    }
-    
-    .hero__title {
-        font-size: 2.4rem;
-        letter-spacing: 4px;
-        padding: 0 1rem;
-    }
-    
-    .feature--brand,
-    .feature--audience {
-        padding: 3rem 1.5rem;
-    }
-    
-    .feature__text > h2 {
-        font-size: 2.4rem;
-    }
-    
-    .testimonials {
-        padding: 4rem 1.5rem;
-    }
-    
-    .gallery {
-        grid-template-columns: 1fr;
-    }
-    
-    footer {
-        padding: 3rem 1.5rem;
-    }
+  .header__container {
+    padding: 1.5rem 1.5rem;
+    width: 95%;
+  }
+
+  .hero__title {
+    font-size: 3rem;
+    letter-spacing: 4px;
+    padding: 0 1rem;
+  }
+
+  .feature--brand,
+  .feature--audience {
+    padding: 3rem 1.5rem;
+  }
+
+  .feature__text > h2 {
+    font-size: 2.4rem;
+  }
+
+  .testimonials {
+    padding: 4rem 1.5rem;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  footer {
+    padding: 3rem 1.5rem;
+  }
 }

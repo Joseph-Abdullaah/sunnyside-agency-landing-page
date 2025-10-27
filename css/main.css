@@ -46,6 +46,10 @@ header {
 }
 
 
+nav {
+    position: relative;
+}
+
 nav > .nav__list {
     display: flex;
     justify-content: space-between;
@@ -470,6 +474,8 @@ footer {
         gap: 3rem;
         z-index: 1000;
         box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        width: 90%;
+        margin: 0 auto;
     }
     
     .nav__list::before {
